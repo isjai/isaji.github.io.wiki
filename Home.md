@@ -6,6 +6,8 @@
 
 ## ２．使用するソフト
 　　　　* stm32CubeMX(stm32マイコンで使用する機能、Pinの設定）
+***
+
 　　　　* VScode
        * PlatformIO(VScodeの拡張機能としてインストール)
 　　　　* Anaconda(python3.x、pipコマンドの実行環境としてインストール)
