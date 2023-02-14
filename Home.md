@@ -43,5 +43,11 @@
        Anaconda Promptを起動して”pip install pip”を実行する。
 ![image](https://user-images.githubusercontent.com/125327658/218673537-3558c2bc-4c7b-4f5e-a8d0-c15734c416a5.png)
 
+    6.　Git
+
+　　　　インターネット上でwindows用のGitインストールイメージを探し、ダウンロードしてインストールする。
+![image](https://user-images.githubusercontent.com/125327658/218674166-90eb37a1-8cb6-480d-adda-bf0092140203.png)
+
+
 
 
