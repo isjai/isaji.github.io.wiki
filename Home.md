@@ -17,7 +17,7 @@
 
 > 　　　　* Git(VScodeでのソースコードの履歴管理)
 
-> 　　　　* stm32pio(stm32CubeMXで生成したコードをPlatformIO用にコンバートする)
+> 　　　　* stm32pio(stm32CubeMXで生成したプロジェクトをPlatformIO用にコンバートする)
 
 ## ３．各ソフトのインストール手順
 　　　1. stm32CubeMX
@@ -48,6 +48,15 @@
 　　　　インターネット上でwindows用のGitインストールイメージを探し、ダウンロードしてインストールする。
 ![Screenshot 2023-02-14 at 16-57-12 Git](https://user-images.githubusercontent.com/125327658/218674263-b6cfe8a0-2817-4080-ad9a-278d2ee59a31.png)
 
+　　7.　PlatformIO
 
+　　　　Anaconda Prompt上で”pip install stm32pio”を実行する
 
+## ４．使用手順
 
+2.1.　TM32マイコンの設定を行う。STM32CubeMXで使用する機能とPinを設定する。
+      STM32CubeMXを起動して、新たにプロジェクトを作成する。
+      ProjectMaanagerタブをクリックしてToolchain/IDEを「STM32CubeIDE」に設定する。
+      マイコンのハードの設定が完了したら、「GENERATE CODE」ボタンをクリックする。
+      
+2.2.  PlatformIOで開発できるようにstm32pioでプロジェクトを変換する。
