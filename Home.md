@@ -61,3 +61,13 @@
       マイコンのハードの設定が完了したら、「GENERATE CODE」ボタンをクリックする。
       
 2.2.  PlatformIOで開発できるようにstm32pioでプロジェクトを変換する。
+
+　　　事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHをwindowsの環境変数に登録する。
+　　　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\
+　　　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\
+
+     windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で上記のPATHをペーストする。
+
+![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
+
+　　　　
