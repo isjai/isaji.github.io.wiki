@@ -46,7 +46,7 @@
     6.　Git
 
 　　　　インターネット上でwindows用のGitインストールイメージを探し、ダウンロードしてインストールする。
-![image](https://user-images.githubusercontent.com/125327658/218674166-90eb37a1-8cb6-480d-adda-bf0092140203.png)
+![Screenshot 2023-02-14 at 16-57-12 Git](https://user-images.githubusercontent.com/125327658/218674263-b6cfe8a0-2817-4080-ad9a-278d2ee59a31.png)
 
 
 
