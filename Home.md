@@ -38,5 +38,10 @@
 　　　　インターネット上からインストールイメージをダウンロードしてインストールする。
 ![Screenshot 2023-02-14 at 16-49-59 Anaconda Anaconda Distribution](https://user-images.githubusercontent.com/125327658/218672747-8e898e4f-f05a-41bb-9f16-ecfdf5e5d242.png)
 
+     5. pip 
+
+       Anaconda Promptを起動して”pip install pip”を実行する。
+![image](https://user-images.githubusercontent.com/125327658/218673537-3558c2bc-4c7b-4f5e-a8d0-c15734c416a5.png)
+
 
 
