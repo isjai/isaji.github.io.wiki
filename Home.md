@@ -30,10 +30,13 @@
 
      3. PlatformIO
 
-       VScode上の拡張機能から
+       VScode上の拡張機能からインストールする
 ![image](https://user-images.githubusercontent.com/125327658/218672023-aa8b59ba-1510-445f-bc7c-40a253296054.png)
 
+     4. Anaconda
 
+　　　　インターネット上からインストールイメージをダウンロードしてインストールする。
+![Screenshot 2023-02-14 at 16-49-59 Anaconda Anaconda Distribution](https://user-images.githubusercontent.com/125327658/218672747-8e898e4f-f05a-41bb-9f16-ecfdf5e5d242.png)
 
 
 
