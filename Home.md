@@ -28,6 +28,12 @@
 
 　　　　インターネット上のmicrosoft製VScodeのインストールイメージをダウンロードしてインストールする。
 
+     3. PlatformIO
+
+       VScode上の拡張機能から
+![image](https://user-images.githubusercontent.com/125327658/218672023-aa8b59ba-1510-445f-bc7c-40a253296054.png)
+
+
 
 
 
