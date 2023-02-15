@@ -48,27 +48,23 @@
       
 ### 2.2.  PlatformIOで開発できるようにstm32pioでプロジェクトを変換する。
 
-　　　事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを\
-     windowsの環境変数に登録する。\
+　　　・事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを\
+　　　　　windowsの環境変数に登録する。
+　　　　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\
+　　　　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\
+　　　　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
+　　　　上記のPATHをペーストする。\
+　　　　環境変数は一度設定すれば、次からは設定の必要はない。
+　　　　![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
 
-　　　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\
-　　　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\
-　　　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
-     上記のPATHをペーストする。\
-　　　環境変数は一度設定すれば、次からは設定の必要はない。
+　　　・Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。
+　　　　例：　> `cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\`
 
-![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
+　　　・stm32pioを以下のようにして実行する。
+　     stm32pio new -d **C:\Users\isaji\Documents\PlatformIO\Projects\adc1\** -b **bluepill_f103c8** --start-editor=code --with-build
+　　　　太字の部分はプロジェクトファイルの位置と対象のマイコンによって変える。マイコンの形式はPlatformIOのプロジェクトページに登録されているので、それを参照する。
+　　　　![stm32pio実行画面](https://user-images.githubusercontent.com/125327658/218748871-70c931f9-1f8e-4ae8-bd4b-457f7bcd2669.jpg)
 
-　　　Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。
-
-　　　例：　> `cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\`
-
-　　　stm32pioを以下のようにして実行する。
-
-     stm32pio new -d **C:\Users\isaji\Documents\PlatformIO\Projects\adc1\** -b **bluepill_f103c8** --start-editor=code --with-build
-　　　太字の部分はプロジェクトファイルの位置と対象のマイコンによって変える。マイコンの形式はPlatformIOのプロジェクトページに登録されているので、それを参照する。
-![stm32pio実行画面](https://user-images.githubusercontent.com/125327658/218748871-70c931f9-1f8e-4ae8-bd4b-457f7bcd2669.jpg)
-
-　　　プロジェクトのコンバートが正常に行えるとVScodeが立ち上がる。
-![image](https://user-images.githubusercontent.com/125327658/218749382-4db328fa-b65c-4777-b9b4-f88b89ad1e59.png)
+　　　　プロジェクトのコンバートが正常に行えるとVScodeが立ち上がる。
+　　　　![image](https://user-images.githubusercontent.com/125327658/218749382-4db328fa-b65c-4777-b9b4-f88b89ad1e59.png)
 
