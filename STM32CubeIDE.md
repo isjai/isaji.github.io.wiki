@@ -18,7 +18,19 @@ STM32CubeIDEを起動する前にこれから新規に作成していくプロ�
 
 マイコンの初期設定はCubeMXで設定し、その内容はコードを生成した時にすべてC言語になってプロジェクトファイルに組まれているので、ユーザーはCore　＞　Src　＞main.c
 にユーザーコードを記述する。\
-注意点：CubeIDEとPlatformIOではユーザーコードを記述する
-![ファイルの説明](https://user-images.githubusercontent.com/125327658/218944918-e7d93b25-c21e-4f5a-906a-a24560b55f63.jpg)
 
-![PlatoformIO説明１](https://user-images.githubusercontent.com/125327658/218948100-b9d44891-946e-437e-84a8-a65a1535aa46.jpg)
+![ファイルの説明](https://user-images.githubusercontent.com/125327658/218944918-e7d93b25-c21e-4f5a-906a-a24560b55f63.jpg)\
+
+注意点：**CubeIDEとPlatformIOではユーザーコードを記述するディレクトリが違うので注意すること。**
+
+![PlatoformIO説明１](https://user-images.githubusercontent.com/125327658/218949333-8afb7f0a-9cfd-428a-a04d-7d0dd457c408.jpg)
+
+
+# プログラムの作成手順
+　　・main.cにユーザーコードを書き込む\
+　　・プログラムのビルド\
+　　・デバッガーの起動\
+     デバッガーの構成にて、ST-Link（ST-Link　GDB　server）を指定（デフォルト）。Reset behaviourは Software system resetを選択する。\
+　　　
+![CubeIDEデバッグ構成](https://user-images.githubusercontent.com/125327658/218956310-31965d86-e3d2-47b7-a187-9cdb5fdbc79b.jpg)
+
