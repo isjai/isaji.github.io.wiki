@@ -37,7 +37,8 @@
      4. Anaconda
 
 　　　　インターネット上からインストールイメージをダウンロードしてインストールする。
-![Screenshot 2023-02-14 at 16-49-59 Anaconda Anaconda Distribution](https://user-images.githubusercontent.com/125327658/218672747-8e898e4f-f05a-41bb-9f16-ecfdf5e5d242.png)
+![anaconda](https://user-images.githubusercontent.com/125327658/218908450-60bcffe7-11ee-4581-ba86-26830dcd3fea.jpg)
+
 
      5. pip 
 
