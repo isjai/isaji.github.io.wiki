@@ -31,6 +31,7 @@
      4. Anaconda
 
 　　　　インターネット上からインストールイメージをダウンロードしてインストールする。
+![anaconda (2)](https://user-images.githubusercontent.com/125327658/218912470-b97922dc-c471-4ba8-a2fc-d0510739c28d.jpg)
 
 
 
