@@ -7,9 +7,9 @@
 ## ２．使用するソフト
          stm32CubeMX(stm32マイコンで使用する機能、Pinの設定）\
  　　　　 VScode \
-　　　　　PlatformIO(VScodeの拡張機能としてインストール)\
+　　　  　PlatformIO(VScodeの拡張機能としてインストール)\
  　　　　 Anaconda(python3.x、pipコマンドの実行環境としてインストール) \
-　　　　　pip(Git、stm32pioインストールに必要)\
+　　　  　pip(Git、stm32pioインストールに必要)\
  　　　　 Git(VScodeでのソースコードの履歴管理)\
  　　　　 stm32pio(stm32CubeMXで生成したプロジェクトをPlatformIO用にコンバートする)\
 
