@@ -21,3 +21,4 @@ STM32CubeIDEを起動する前にこれから新規に作成していくプロ�
 注意点：CubeIDEとPlatformIOではユーザーコードを記述する
 ![ファイルの説明](https://user-images.githubusercontent.com/125327658/218944918-e7d93b25-c21e-4f5a-906a-a24560b55f63.jpg)
 
+![PlatoformIO説明１](https://user-images.githubusercontent.com/125327658/218948100-b9d44891-946e-437e-84a8-a65a1535aa46.jpg)
