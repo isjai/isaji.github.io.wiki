@@ -20,11 +20,11 @@
 　　　　インターネット上のmicrosoft製VScodeのインストールイメージをダウンロードしてインストールする。\
 　　　3. PlatformIO\
        VScode上の拡張機能からインストールする。\
-![PlatformIO](https://user-images.githubusercontent.com/125327658/218907863-c574e484-58ad-47d5-8c2d-0e95be86adee.jpg)\
+　　　![PlatformIO](https://user-images.githubusercontent.com/125327658/218907863-c574e484-58ad-47d5-8c2d-0e95be86adee.jpg)\
 　　　4. Anaconda\
 　　　　インターネット上からインストールイメージをダウンロードしてインストールする。\
 ![anaconda](https://user-images.githubusercontent.com/125327658/218912905-d1901c7d-aec8-4c96-9b41-dda1ccd0d04e.jpg)\
-　　　5. pip\ 
+　　　5. pip \
        Anaconda Promptを起動して　`pip install pip`　を実行する。\
 ![pip_install](https://user-images.githubusercontent.com/125327658/218913468-76abd0ad-2856-4b5d-864d-a2acc5a227b7.jpg)\
 　　　6.　Git\
