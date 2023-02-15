@@ -56,12 +56,11 @@
 
 ## ４．使用手順
 
-2.1.　TM32マイコンの設定を行う。STM32CubeMXで使用する機能とPinを設定する。
+2.1.　TM32マイコンの設定を行う。STM32CubeMXで使用する機能とPinを設定する。\
 
-　　　STM32CubeMXを起動して、新たにプロジェクトを作成する。
-　　　注意！　**プロジェクトのディレクトリは必ず、Cドライブの中に作ること。USBドライブはダメ。**
-　　　ProjectManagerタブをクリックしてToolchain/IDEを「STM32CubeIDE」に設定する。
-
+　　　STM32CubeMXを起動して、新たにプロジェクトを作成する。\
+　　　注意！　**プロジェクトのディレクトリは必ず、Cドライブの中に作ること。USBドライブはダメ。**\
+　　　ProjectManagerタブをクリックしてToolchain/IDEを「STM32CubeIDE」に設定する。\
 　　　マイコンのハードの設定が完了したら、「GENERATE CODE」ボタンをクリックする。
       
 2.2.  PlatformIOで開発できるようにstm32pioでプロジェクトを変換する。
