@@ -42,7 +42,7 @@
 
      5. pip 
 
-       Anaconda Promptを起動して”`pip install pip`”を実行する。
+       Anaconda Promptを起動して`pip install pip`を実行する。
 ![image](https://user-images.githubusercontent.com/125327658/218673537-3558c2bc-4c7b-4f5e-a8d0-c15734c416a5.png)
 
     6.　Git
@@ -52,7 +52,7 @@
 
 　　7.　PlatformIO
 
-　　　　Anaconda Prompt上で”`pip install stm32pio`”を実行する
+　　　　Anaconda Prompt上で`pip install stm32pio`を実行する
 
 ## ４．使用手順
 
