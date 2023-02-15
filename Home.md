@@ -42,7 +42,7 @@
 
      5. pip 
 
-       Anaconda Promptを起動して”pip install pip”を実行する。
+       Anaconda Promptを起動して”`pip install pip`”を実行する。
 ![image](https://user-images.githubusercontent.com/125327658/218673537-3558c2bc-4c7b-4f5e-a8d0-c15734c416a5.png)
 
     6.　Git
@@ -52,7 +52,7 @@
 
 　　7.　PlatformIO
 
-　　　　Anaconda Prompt上で”pip install stm32pio”を実行する
+　　　　Anaconda Prompt上で”`pip install stm32pio`”を実行する
 
 ## ４．使用手順
 
@@ -75,11 +75,11 @@
 ![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
 
 　　　Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。
-　　　例：　> cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\
+　　　例：　> `cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\`
 
 　　　stm32pioを以下のようにして実行する。
 
-     stm32pio new -d **C:\Users\isaji\Documents\PlatformIO\Projects\adc1\** -b **bluepill_f103c8** --start-editor=code --with-build
+     s`tm32pio new -d **C:\Users\isaji\Documents\PlatformIO\Projects\adc1\** -b **bluepill_f103c8** --start-editor=code --with-build`
 　　　太字の部分はプロジェクトファイルの位置と対象のマイコンによって変える。マイコンの形式はPlatformIOのプロジェクトページに登録されているので、それを参照する。
 ![stm32pio実行画面](https://user-images.githubusercontent.com/125327658/218748871-70c931f9-1f8e-4ae8-bd4b-457f7bcd2669.jpg)
 
