@@ -17,6 +17,7 @@ STM32CubeIDEを起動する前にこれから新規に作成していくプロ�
 ![プロジェクトファイル](https://user-images.githubusercontent.com/125327658/218927530-570d3135-5937-4245-9d71-e226ea93279a.jpg)
 
 マイコンの初期設定はCubeMXで設定し、その内容はコードを生成した時にすべてC言語になってプロジェクトファイルに組まれているので、ユーザーはCore　＞　Src　＞main.c
-にコードを作成する。\
+にユーザーコードを記述する。\
+注意点：CubeIDEとPlatformIOではユーザーコードを記述する
 ![ファイルの説明](https://user-images.githubusercontent.com/125327658/218944918-e7d93b25-c21e-4f5a-906a-a24560b55f63.jpg)
 
