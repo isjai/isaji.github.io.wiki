@@ -50,8 +50,8 @@
 
 　　　・事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを\
 　　　　windowsの環境変数に登録する。\
-　　　　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\
-　　　　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\
+　　　　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\\
+　　　　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\\
 　　　　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
 　　　　上記のPATHをペーストする。\
 　　　　環境変数は一度設定すれば、次からは設定の必要はない。
