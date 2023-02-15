@@ -5,32 +5,32 @@
 　　　　ターゲット：BluePill(STM32f103c8t6)、中華製ST-Link V2\
 
 ## ２．使用するソフト
-         stm32CubeMX(stm32マイコンで使用する機能、Pinの設定）\
- 　　　　 VScode \
-　　　  　PlatformIO(VScodeの拡張機能としてインストール)\
- 　　　　 Anaconda(python3.x、pipコマンドの実行環境としてインストール) \
-　　　  　pip(Git、stm32pioインストールに必要)\
- 　　　　 Git(VScodeでのソースコードの履歴管理)\
- 　　　　 stm32pio(stm32CubeMXで生成したプロジェクトをPlatformIO用にコンバートする)\
+         ・stm32CubeMX(stm32マイコンで使用する機能、Pinの設定）\
+ 　　　　 ・VScode \
+　　　  　・PlatformIO(VScodeの拡張機能としてインストール)\
+ 　　　　 ・Anaconda(python3.x、pipコマンドの実行環境としてインストール) \
+　　　  　・pip(Git、stm32pioインストールに必要)\
+ 　　　　 ・Git(VScodeでのソースコードの履歴管理)\
+ 　　　　 ・stm32pio(stm32CubeMXで生成したプロジェクトをPlatformIO用にコンバートする)\
 
 ## ３．各ソフトのインストール手順
-　　　1. stm32CubeMX
+　　　1. stm32CubeMX\
 　　　　STマイクロ社のホームページからダウンロードしてインストールする。 \
-     2. VScode
+     2. VScode\
 　　　　インターネット上のmicrosoft製VScodeのインストールイメージをダウンロードしてインストールする。\
-     3. PlatformIO
+     3. PlatformIO\
        VScode上の拡張機能からインストールする。\
 ![PlatformIO](https://user-images.githubusercontent.com/125327658/218907863-c574e484-58ad-47d5-8c2d-0e95be86adee.jpg)
-     4. Anaconda
+     4. Anaconda\
 　　　　インターネット上からインストールイメージをダウンロードしてインストールする。\
 ![anaconda](https://user-images.githubusercontent.com/125327658/218912905-d1901c7d-aec8-4c96-9b41-dda1ccd0d04e.jpg)
-     5. pip 
+     5. pip\ 
        Anaconda Promptを起動して　`pip install pip`　を実行する。\
 ![pip_install](https://user-images.githubusercontent.com/125327658/218913468-76abd0ad-2856-4b5d-864d-a2acc5a227b7.jpg)
-    6.　Git
+    6.　Git\
 　　　　インターネット上でwindows用のGitインストールイメージを探し、ダウンロードしてインストールする。\
 ![Git_install](https://user-images.githubusercontent.com/125327658/218913743-164b570f-383d-48f4-9a62-482dcfba5d0d.jpg)
-　　7.　PlatformIO
+　　7.　PlatformIO\
 　　　　Anaconda Prompt上で　`pip install stm32pio`　を実行する。\
 
 ## ４．使用手順
