@@ -39,7 +39,8 @@
      5. pip 
 
        Anaconda Promptを起動して　`pip install pip`　を実行する。
-![image](https://user-images.githubusercontent.com/125327658/218673537-3558c2bc-4c7b-4f5e-a8d0-c15734c416a5.png)
+![pip_install](https://user-images.githubusercontent.com/125327658/218913468-76abd0ad-2856-4b5d-864d-a2acc5a227b7.jpg)
+
 
     6.　Git
 
