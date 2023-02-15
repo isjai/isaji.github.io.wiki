@@ -78,6 +78,7 @@
 ![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
 
 　　　Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。
+
 　　　例：　> `cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\`
 
 　　　stm32pioを以下のようにして実行する。
