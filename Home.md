@@ -31,7 +31,8 @@
      3. PlatformIO
 
        VScode上の拡張機能からインストールする
-![image](https://user-images.githubusercontent.com/125327658/218672023-aa8b59ba-1510-445f-bc7c-40a253296054.png)
+![PlatformIO](https://user-images.githubusercontent.com/125327658/218907863-c574e484-58ad-47d5-8c2d-0e95be86adee.jpg)
+
 
      4. Anaconda
 
