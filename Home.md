@@ -57,14 +57,14 @@
 　　　　環境変数は一度設定すれば、次からは設定の必要はない。
 　　　　![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
 
-　　　・Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。
+　　　・Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。\
 　　　　例：　> `cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\`
 
-　　　・stm32pioを以下のようにして実行する。
+　　　・stm32pioを以下のようにして実行する。\
 　     stm32pio new -d **C:\Users\isaji\Documents\PlatformIO\Projects\adc1\** -b **bluepill_f103c8** --start-editor=code --with-build
 　　　　太字の部分はプロジェクトファイルの位置と対象のマイコンによって変える。マイコンの形式はPlatformIOのプロジェクトページに登録されているので、それを参照する。
 　　　　![stm32pio実行画面](https://user-images.githubusercontent.com/125327658/218748871-70c931f9-1f8e-4ae8-bd4b-457f7bcd2669.jpg)
 
-　　　　プロジェクトのコンバートが正常に行えるとVScodeが立ち上がる。
+　　　　プロジェクトのコンバートが正常に行えるとVScodeが立ち上がる。\
 　　　　![image](https://user-images.githubusercontent.com/125327658/218749382-4db328fa-b65c-4777-b9b4-f88b89ad1e59.png)
 
