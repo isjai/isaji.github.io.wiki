@@ -45,7 +45,8 @@
     6.　Git
 
 　　　　インターネット上でwindows用のGitインストールイメージを探し、ダウンロードしてインストールする。
-![Screenshot 2023-02-14 at 16-57-12 Git](https://user-images.githubusercontent.com/125327658/218674263-b6cfe8a0-2817-4080-ad9a-278d2ee59a31.png)
+![Git_install](https://user-images.githubusercontent.com/125327658/218913743-164b570f-383d-48f4-9a62-482dcfba5d0d.jpg)
+
 
 　　7.　PlatformIO
 
