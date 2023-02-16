@@ -3,7 +3,7 @@ BluePill(STM32f103c8t6）をST-Linkを使ってデッバクする上で必ず行
 　　　・実行周波数\
 があります。STM32CubeMXの使い方と併せて以下に手順を説明する。
 
-## 　１．使用するMCUの選択 
+## １．使用するMCUの選択 
 
     CubeMXを起動して最初の画面で「ACCESS TO MCU SELECTOR」ボタンをクリックして使用するMCU（マイコン）を指定する画面に移行する。
 ![CubeMX1](https://user-images.githubusercontent.com/125327658/219229865-fefcb809-2f87-472e-8e6d-1089fa80caec.jpg)\
@@ -21,11 +21,13 @@ BluePill(STM32f103c8t6）をST-Linkを使ってデッバクする上で必ず行
 ![CubeMX5](https://user-images.githubusercontent.com/125327658/219245973-e92ffaec-60d3-44f4-987d-1f0e046de04b.jpg)
 
 
-##    2. デバック用設定
+## 2. デバック用設定
+## 2.1　デバッグワイヤー
    ST-Linkを使ってステップ実行等のデバック機能を使う場合は、ここで右側のCategoriesから「System Core」＞「SYS」をクリックして\
    真ん中の「Mode」枠にある「Debug」の枠をクリックして「No Debug」を「Serial Wire」に変える。\
 ![CubeMX6](https://user-images.githubusercontent.com/125327658/219248162-4ed372bc-0d10-42b6-b381-cfc5774ca45d.jpg)
 
+## 2.2　実行周波数
    次に、MCUのクロックスピードをカタログ数値にセットする。手順は右側のCategoriesから「System Core」＞「RCC」をクリック、\
    「High Speed Clock（HSE)」の枠をクリックして「Disable」を「Crystal/Ceramic Resonator」に変える。\
 ![CubeMX7](https://user-images.githubusercontent.com/125327658/219250301-661c5856-13c9-44bf-9160-c2a5e4a593d9.jpg)
