@@ -39,5 +39,8 @@ BluePill(STM32f103c8t6）をST-Linkを使ってデッバクする上で必ず行
 　　以下の表示が出るので「OK」をクリックする。\
 ![CubeMX10](https://user-images.githubusercontent.com/125327658/219256085-0be08571-795a-4e49-a9ef-f7ad3f06ad9c.jpg)
 
+   変更されると以下の画面になる（HCLKを変更するとMCU全体のクロックを自動的に調整する）。\
+![CubeMX11](https://user-images.githubusercontent.com/125327658/219258259-336711df-df69-45e7-9ad4-003a18335a8b.jpg)
 
    
+＞終了　--　以上がデバッグように最低限必要な設定。使用するI/O別の設定はサンプルソフトにて紹介している。
