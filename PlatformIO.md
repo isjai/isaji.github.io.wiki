@@ -42,7 +42,7 @@
 　　　　　https://www.anaconda.com/products/distribution
 
 　　　5. pip \
-　　　　　Anaconda Promptを起動して　`pip install pip`　を実行する。
+　　　　　Anaconda Promptを起動して　`pip install pip`　を実行する。\
 　　　　　![pip_install](https://user-images.githubusercontent.com/125327658/218913468-76abd0ad-2856-4b5d-864d-a2acc5a227b7.jpg)\
 
 　　　6.　Git\
