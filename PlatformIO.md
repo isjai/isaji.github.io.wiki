@@ -2,10 +2,10 @@
   BluePillのソフトをC言語で作成し、**STM32CubeMX**と**Vscode**の拡張機能であるPlatformIOを使って**bilud、debug**を行う手順をソフトのインストールから説明する。
 
 ## はじめに
-     STM32マイコンの開発環境としてソフト作成からデバックまでを間違いなく簡単に行うのなら、STマイクロエレクトロニクス社が無料で提供しているSTM32CubeIDEとCubeMX\
-     をインストールして使うことを進める。\
-     しかし、巷で安価に出回っているSTM32f103C8T6を載せた評価ボードには、シルクと違うMCUが載っていることが往々にしてあり、STM32CubeIDEではMCUが認識できないため\
-　　　デバッグ機能が使えない場合がある。\
+     STM32マイコンの開発環境としてソフト作成からデバックまでを間違いなく簡単に行うのなら、STマイクロエレクトロニクス社が\
+　　　無料で提供しているSTM32CubeIDEとCubeMXをインストールして使うことを薦める。\
+     しかし、巷で安価に出回っているSTM32f103C8T6を載せた評価ボードには、シルクと違うMCUが載っていることが往々にしてあり、
+　　　STM32CubeIDEではMCUが認識できないためデバッグ機能が使えない場合がある。\
      VScodeとPlatformIOを組み合わせてソフト開発を
 
 ## １．用意するもの
@@ -24,17 +24,23 @@
 　　　1. stm32CubeMX\
 　　　　STマイクロ社のホームページからダウンロードしてインストールする。 \
 　　　　 https://www.stmcu.jp/design/sw_dev/pc_soft/52798/
+
 　　　2. VScode\
 　　　　インターネット上のmicrosoft製VScodeのインストールイメージをダウンロードしてインストールする。\
-        https://azure.microsoft.com/ja-jp/products/visual-studio-code
+　　　　　https://azure.microsoft.com/ja-jp/products/visual-studio-code
+
 　　　3. PlatformIO\
 　　　　　VScode上の拡張機能からインストールする。\
 　　　　　![PlatformIO](https://user-images.githubusercontent.com/125327658/218907863-c574e484-58ad-47d5-8c2d-0e95be86adee.jpg)\ 
-        https://platformio.org/
+
+　　　　　https://platformio.org/
+
 　　　4. Anaconda\
 　　　　　インターネット上からインストールイメージをダウンロードしてインストールする。\
 　　　　　![anaconda](https://user-images.githubusercontent.com/125327658/218912905-d1901c7d-aec8-4c96-9b41-dda1ccd0d04e.jpg)\
-        https://www.anaconda.com/products/distribution
+
+　　　　　https://www.anaconda.com/products/distribution
+
 　　　5. pip \
 　　　　　Anaconda Promptを起動して　`pip install pip`　を実行する。
 　　　　　![pip_install](https://user-images.githubusercontent.com/125327658/218913468-76abd0ad-2856-4b5d-864d-a2acc5a227b7.jpg)\
@@ -42,10 +48,14 @@
 　　　6.　Git\
 　　　　　インターネット上でwindows用のGitインストールイメージを探し、ダウンロードしてインストールする。\
 　　　　　![Git_install](https://user-images.githubusercontent.com/125327658/218913743-164b570f-383d-48f4-9a62-482dcfba5d0d.jpg)\
-         https://git-scm.com/
+
+　　　　　https://git-scm.com/
+
 　　　7.　stm32pio　\
 　　　　　Anaconda　Prompt上で　`pip install stm32pio`　を実行する。
-         https://github.com/ussserrr/stm32pio
+
+　　　　　https://github.com/ussserrr/stm32pio
+
 ## ４．使用手順
 
 ### 2.1.　TM32マイコンの設定を行う。STM32CubeMXで使用する機能とPinを設定する。
@@ -74,8 +84,9 @@
 　     `stm32pio new -d C:\Users\isaji\Documents\PlatformIO\Projects\adc1\ -b bluepill_f103c8 --start-editor=code --with-build`
 
 　　　　ディレクトリPATHとCPUの名称(bluepill_f103c8)はプロジェクトファイルのPATHと対象のマイコンに合わせること。\
-　　　　マイコンの形式はPlatformIOのプロジェクトページに登録されているので、以下を参照する。\
+　　　　マイコンの形式はPlatformIOのプロジェクトページに登録されているので、以下を参照すると良い。\
 　　　　https://docs.platformio.org/en/latest/boards/index.html
+
 　　　　![stm32pio実行画面](https://user-images.githubusercontent.com/125327658/218748871-70c931f9-1f8e-4ae8-bd4b-457f7bcd2669.jpg)
 
 　　　　プロジェクトのコンバートが正常に行われれるとVScodeが立ち上がる。\
