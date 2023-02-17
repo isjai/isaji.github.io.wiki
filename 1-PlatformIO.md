@@ -1,5 +1,5 @@
 # PlatformIOでBluePill(STM32f103c8t6)
-  BluePillのソフトをC言語で作成し、**STM32CubeMX**と**Vscode**の拡張機能であるPlatformIOを使って**bilud、debug**を行う手順をソフトのインストールから説明する。
+  BluePillのソフト開発環境として**STM32CubeMX**と**Vscode**の拡張機能であるPlatformIOによる開発環境の構築手順をソフトのインストールから説明する。
 
 ## はじめに
      STM32マイコンの開発環境としてソフト作成からデバックまでを間違いなく簡単に行うのなら、STマイクロエレクトロニクス社が\
