@@ -1,5 +1,5 @@
 # PlatformIOでBluePill(STM32f103c8t6)
-  BluePillのソフト開発環境として**STM32CubeMX**と**Vscode**の拡張機能であるPlatformIOによる開発環境の構築手順をソフトのインストールから説明する。
+  **STM32CubeMX**と**Vscode**の拡張機能であるPlatformIOをBluePillのソフト開発環境として使う場合の構築手順をソフトのインストールから説明する。
 
 ## はじめに
      STM32マイコンの開発環境としてソフト作成からデバックまでを間違いなく簡単に行うのなら、STマイクロエレクトロニクス社が\
