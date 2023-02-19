@@ -92,7 +92,7 @@
 　　　　プロジェクトのコンバートが正常に行われれるとVScodeが立ち上がる。\
 　　　　![image](https://user-images.githubusercontent.com/125327658/218749382-4db328fa-b65c-4777-b9b4-f88b89ad1e59.png)
 
-　　　この画面まで来たらソフト作成準備が完了したことになる。
+　　　以上でソフト作成準備が完了。
 
 
 
