@@ -2,11 +2,11 @@
   **STM32CubeMX**と**Vscode**の拡張機能であるPlatformIOをBluePillのソフト開発環境として使う場合の構築手順をソフトのインストールから説明する。
 
 ## はじめに
-***    STM32マイコンの開発環境としてソフト作成からデバックまでを間違いなく簡単に行うのなら、STマイク\
-　　　ロエレクトロニクス社が無料で提供しているSTM32CubeIDEとCubeMXをインストールして使うことを薦める。\
-     しかし、巷で安価に出回っているSTM32f103C8T6を載せた評価ボードには、シルクと違うMCUが載っている\
-　　　ことが往々にしてあり、STM32CubeIDEではMCUが認識できないためデバッグ機能が使えない場合がある。\
-     VScodeとPlatformIOを組み合わせてソフト開発を
+STM32マイコンの開発環境としてソフト作成からデバックまでを間違いなく簡単に行うのなら、STマイク\
+ロエレクトロニクス社が無料で提供しているSTM32CubeIDEとCubeMXをインストールして使うことを薦める。 \
+しかし、巷で安価に出回っているSTM32f103C8T6を載せた評価ボードには、シルクと違うMCUが載っている\
+ことが往々にしてあり、STM32CubeIDEではMCUが認識できないためデバッグ機能が使えない場合がある。\
+VScodeとPlatformIOを組み合わせてソフト開発を
 
 ## １．用意するもの
 　　　　ターゲット：BluePill(STM32f103c8t6)、中華製ST-Link V2\
@@ -58,36 +58,36 @@
 
 ## ４．プログラム作成手順
 
-### 2.1.　TM32マイコンの設定を行う。STM32CubeMXで使用する機能とPinを設定する。
-
-　　　・STM32CubeMXを起動して、新たにプロジェクトを作成する。\
-　　　　　注意！　**プロジェクトのディレクトリは必ず、Cドライブの中に作ること。USBドライブはダメ。**\
-　　　・ProjectManagerタブをクリックしてToolchain/IDEを「STM32CubeIDE」に設定する。\
-　　　・マイコンのハードの設定が完了したら、「GENERATE CODE」ボタンをクリックする。
+### 2.1.　TM32MCUの設定
+STM32CubeMXで使用する機能とPinを設定する。\
+・STM32CubeMXを起動して、新たにプロジェクトを作成する。\
+　注意！　**プロジェクトのディレクトリは必ず、Cドライブの中に作ること。USBドライブはダメ。**\
+・ProjectManagerタブをクリックしてToolchain/IDEを「STM32CubeIDE」に設定する。\
+・マイコンのハードの設定が完了したら、「GENERATE CODE」ボタンをクリックする。
       
-### 2.2.  PlatformIOで開発できるようにstm32pioでプロジェクトを変換する。
+### 2.2.  stm32pioでプロジェクト変換
+PlatformIOで開発できるようにstm32pioでプロジェクトを変換する。\
+・事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを\
+　windowsの環境変数に登録する。\
+　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\　\
+　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\　\
+　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
+　上記のPATHをペーストする。\
+　環境変数は一度設定すれば、次からは設定の必要はない。
+　![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
 
-　　　・事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを\
-　　　　windowsの環境変数に登録する。\
-　　　　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\　\
-　　　　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\　\
-　　　　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
-　　　　上記のPATHをペーストする。\
-　　　　環境変数は一度設定すれば、次からは設定の必要はない。
-　　　　![環境変数設定](https://user-images.githubusercontent.com/125327658/218742299-cb124764-44e2-4b9b-97a3-4986ec502244.jpg)
+・Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。\
+　例：　> `cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\`
 
-　　　・Anaconda Promptを立ち上げる。次に変換する対象のプロジェクトのディレクトリに移動する。\
-　　　　例：　> `cd C:\Users\isaji\Documents\PlatformIO\Projects\adc1\`
+・stm32pioを以下のようにして実行する。\
 
-　　　・stm32pioを以下のようにして実行する。\
+ `stm32pio new -d C:\Users\isaji\Documents\PlatformIO\Projects\adc1\ -b bluepill_f103c8 --start-editor=code --with-build`
 
-　     `stm32pio new -d C:\Users\isaji\Documents\PlatformIO\Projects\adc1\ -b bluepill_f103c8 --start-editor=code --with-build`
+　ディレクトリPATHとCPUの名称(bluepill_f103c8)はプロジェクトファイルのPATHと対象のマイコンに合わせること。\
+　マイコンの形式はPlatformIOのプロジェクトページに登録されているので、以下を参照すると良い。\
+　https://docs.platformio.org/en/latest/boards/index.html
 
-　　　　ディレクトリPATHとCPUの名称(bluepill_f103c8)はプロジェクトファイルのPATHと対象のマイコンに合わせること。\
-　　　　マイコンの形式はPlatformIOのプロジェクトページに登録されているので、以下を参照すると良い。\
-　　　　https://docs.platformio.org/en/latest/boards/index.html
-
-　　　　![stm32pio実行画面](https://user-images.githubusercontent.com/125327658/218748871-70c931f9-1f8e-4ae8-bd4b-457f7bcd2669.jpg)
+　![stm32pio実行画面](https://user-images.githubusercontent.com/125327658/218748871-70c931f9-1f8e-4ae8-bd4b-457f7bcd2669.jpg)
 
 　　　　プロジェクトのコンバートが正常に行われれるとVScodeが立ち上がる。\
 　　　　![image](https://user-images.githubusercontent.com/125327658/218749382-4db328fa-b65c-4777-b9b4-f88b89ad1e59.png)
