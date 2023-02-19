@@ -56,7 +56,7 @@
 
 　　　　　https://github.com/ussserrr/stm32pio
 
-## ４．使用手順
+## ４．プログラム作成手順
 
 ### 2.1.　TM32マイコンの設定を行う。STM32CubeMXで使用する機能とPinを設定する。
 
