@@ -4,9 +4,10 @@
 ## はじめに
 STM32マイコンの開発環境としてソフト作成からデバックまでを間違いなく簡単に行うのなら、STマイク\
 ロエレクトロニクス社が無料で提供しているSTM32CubeIDEとCubeMXをインストールして使うことを薦める。 \
-しかし、巷で安価に出回っているSTM32f103C8T6を載せた評価ボードには、シルクと違うMCUが載っている\
-ことが往々にしてあり、STM32CubeIDEではMCUが認識できないためデバッグ機能が使えない場合がある。\
-VScodeとPlatformIOを組み合わせてソフト開発を
+しかし、巷で安価に出回っているSTM32f103C8T6を載せた評価ボードには、シルクと違う互換MCUが載っている\
+ことが往々にしてあり、STM32CubeIDEの場合デバッグ機能が使えない。\
+VScodeとPlatformIOを組み合わせであれば、互換MCUもMCUチップIDを互換MCUに合わせて設定を変えれば問題なく\
+デッバク機能が動くので、こちらを薦める。\
 
 ## １．用意するもの
 　　　　ターゲット：BluePill(STM32f103c8t6)、中華製ST-Link V2\
@@ -35,16 +36,16 @@ VScodeとPlatformIOを組み合わせてソフト開発を
 
 　　　　　https://platformio.org/
 
-　　　4. Pythonの最新版インストール\
-         既にPythonをインストールしている場合は、一度アンインストールしてから再度、\
+　　　4. Pythonの最新版インストール \
+　　　　　既にPythonをインストールしている場合は、一度アンインストールしてから再度、\
 　　　　　インターネット上から最新版のインストールイメージをダウンロードしてインストールする。\
-　　　　　![PyhtonInstall](https://user-images.githubusercontent.com/125327658/220237243-d66b7aec-750e-4b38-9346-1c2892078125.jpg)\
+　　　　　![PyhtonInstall](https://user-images.githubusercontent.com/125327658/220237243-d66b7aec-750e-4b38-9346-1c2892078125.jpg) 
 
 
 　　　　　https://www.python.org/downloads/
 
 　　　5. pip \
-　　　　　Anaconda Promptを起動して　`pip install pip`　を実行する。\
+　　　　　DOSプロンプトでpythonを起動して　`pip install pip`　を実行する。\
 　　　　　![pip_install](https://user-images.githubusercontent.com/125327658/218913468-76abd0ad-2856-4b5d-864d-a2acc5a227b7.jpg)\
 
 　　　6.　Git\
@@ -54,7 +55,7 @@ VScodeとPlatformIOを組み合わせてソフト開発を
 　　　　　https://git-scm.com/
 
 　　　7.　stm32pio　\
-　　　　　Anaconda　Prompt上で　`pip install stm32pio`　を実行する。
+　　　　　DOSプロンプトでpythonを起動して　`pip install stm32pio`　を実行する。
 
 　　　　　https://github.com/ussserrr/stm32pio
 
@@ -69,12 +70,14 @@ STM32CubeMXで使用する機能とPinを設定する。\
       
 ### 2.2.  stm32pioでプロジェクト変換
 PlatformIOで開発できるようにstm32pioでプロジェクトを変換する。\
-・事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを\
+・事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを以下の手順で\
 　windowsの環境変数に登録する。\
 　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\　\
 　Pyhton3.9の場合は、stm32pio.exeのディレクトリPATHは：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\　\
 　python3.11の場合、 stm32pio.exeのディレクトリPATHは：C:\Users\isaji\AppData\Local\Programs\Python\Python311\Scripts\　\
-  pythonは使用しているバージョンによってディレクトリが異なる。pythonは新しいバージョンをインストールしても古いバージョンが残っていて
+  pythonは使用しているバージョンによってディレクトリが異なる。pythonは新しいバージョンをインストールしても古いバージョンが残っており\
+　非常にややこしくなるので新しいバージョンをインストールする前に古いバージョンのpythonを全てアンインストールして新しいバージョンを\
+　インストールしたほうが良い。\
 　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
 　上記のPATHをペーストする。\
 　環境変数は一度設定すれば、次からは設定の必要はない。
