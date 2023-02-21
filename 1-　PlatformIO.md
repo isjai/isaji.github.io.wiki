@@ -33,10 +33,11 @@ VScodeとPlatformIOを組み合わせてソフト開発を
 　　　　　VScode上の拡張機能からインストールする。\
 　　　　　![PlatformIO](https://user-images.githubusercontent.com/125327658/218907863-c574e484-58ad-47d5-8c2d-0e95be86adee.jpg)\ 
 
-　　　　　
+　　　　　https://platformio.org/
 
 　　　4. Pythonの最新版インストール\
-　　　　　インターネット上からインストールイメージをダウンロードしてインストールする。\
+         既にPythonをインストールしている場合は、一度アンインストールしてから再度、\
+　　　　　インターネット上から最新版のインストールイメージをダウンロードしてインストールする。\
 　　　　　![PyhtonInstall](https://user-images.githubusercontent.com/125327658/220237243-d66b7aec-750e-4b38-9346-1c2892078125.jpg)\
 
 
@@ -71,7 +72,9 @@ PlatformIOで開発できるようにstm32pioでプロジェクトを変換す�
 ・事前準備として、platformIO.exeのディレクトリPATHとstm32pio.exeのディレクトリPATHを\
 　windowsの環境変数に登録する。\
 　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\　\
-　stm32pio.exeのディレクトリPATH：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\　\
+　Pyhton3.9の場合は、stm32pio.exeのディレクトリPATHは：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\　\
+　python3.11の場合、 stm32pio.exeのディレクトリPATHは：C:\Users\isaji\AppData\Local\Programs\Python\Python311\Scripts\　\
+  pythonは使用しているバージョンによってディレクトリが異なる。pythonは新しいバージョンをインストールしても古いバージョンが残っていて
 　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
 　上記のPATHをペーストする。\
 　環境変数は一度設定すれば、次からは設定の必要はない。
