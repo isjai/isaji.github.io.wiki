@@ -33,13 +33,14 @@ VScodeとPlatformIOを組み合わせてソフト開発を
 　　　　　VScode上の拡張機能からインストールする。\
 　　　　　![PlatformIO](https://user-images.githubusercontent.com/125327658/218907863-c574e484-58ad-47d5-8c2d-0e95be86adee.jpg)\ 
 
-　　　　　https://platformio.org/
+　　　　　
 
-　　　4. Anaconda\
+　　　4. Pythonの最新版インストール\
 　　　　　インターネット上からインストールイメージをダウンロードしてインストールする。\
-　　　　　![anaconda](https://user-images.githubusercontent.com/125327658/218912905-d1901c7d-aec8-4c96-9b41-dda1ccd0d04e.jpg)\
+　　　　　![PyhtonInstall](https://user-images.githubusercontent.com/125327658/220237243-d66b7aec-750e-4b38-9346-1c2892078125.jpg)\
 
-　　　　　https://www.anaconda.com/products/distribution
+
+　　　　　https://www.python.org/downloads/
 
 　　　5. pip \
 　　　　　Anaconda Promptを起動して　`pip install pip`　を実行する。\
