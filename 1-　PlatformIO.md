@@ -75,9 +75,9 @@ PlatformIOで開発できるようにstm32pioでプロジェクトを変換す�
 　platformIO.exeのディレクトリPATH：C:\Users\isaji\.platformio\penv\Scripts\　\
 　Pyhton3.9の場合は、stm32pio.exeのディレクトリPATHは：C:\Users\isaji\AppData\Roaming\Python\Python39\Scripts\　\
 　python3.11の場合、 stm32pio.exeのディレクトリPATHは：C:\Users\isaji\AppData\Local\Programs\Python\Python311\Scripts\　\
-  pythonは使用しているバージョンによってディレクトリが異なる。pythonは新しいバージョンをインストールしても古いバージョンが残っており\
-　非常にややこしくなるので新しいバージョンをインストールする前に古いバージョンのpythonを全てアンインストールして新しいバージョンを\
-　インストールしたほうが良い。\
+  pythonは使用しているバージョンによってディレクトリが異なる。pythonは新しいバージョンをインストールしても\
+　古いバージョンが残っており非常にややこしい状態になるので新しいバージョンをインストールする前に古いバージョンの\
+　pythonを全てアンインストールして新しいバージョンをインストールして使うことを薦める。\
 　windowsの「システム」から「設定」→「詳細情報」画面で環境変数を開いて、PATHの項目に新規登録で\
 　上記のPATHをペーストする。\
 　環境変数は一度設定すれば、次からは設定の必要はない。
